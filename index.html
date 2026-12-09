@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Money</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>💰 My Money</h1>
+    <button class="btn" id="theme">Theme</button>
+  </header>
+
+  <div class="month">
+    <button class="btn" id="prev" aria-label="Previous month">‹</button>
+    <span id="mlabel"></span>
+    <button class="btn" id="next" aria-label="Next month">›</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><small>Income</small><b class="in" id="si"></b></div>
+    <div class="stat"><small>Expenses</small><b class="ex" id="sx"></b></div>
+    <div class="stat"><small>Balance</small><b id="sb"></b></div>
+  </div>
+
+  <div class="tabs">
+    <button class="on" data-t="entries">Entries</button>
+    <button data-t="report">Monthly report</button>
+  </div>
+
+  <section id="entries">
+    <div class="card">
+      <form id="f">
+        <div class="full seg">
+          <label><input type="radio" name="t" value="x" checked><span>Expense</span></label>
+          <label><input type="radio" name="t" value="i"><span>Income</span></label>
+        </div>
+        <input id="amt" type="number" min="1" step="1" placeholder="Amount (TZS)" required>
+        <input id="dt" type="date" required>
+        <input class="full" id="note" placeholder="Note (e.g. Food, Salary, HESLB)" required>
+        <button class="btn p full" type="submit">Add</button>
+      </form>
+    </div>
+    <div class="card" id="list"></div>
+  </section>
+
+  <section id="report" class="hide">
+    <div class="actions">
+      <button class="btn p" id="dlReport">⬇ Monthly report (CSV)</button>
+      <button class="btn" id="dlEntries">⬇ All entries (CSV)</button>
+      <button class="btn" id="print">🖨 Print / Save as PDF</button>
+    </div>
+    <h2 class="print-title">My Money – Monthly Report</h2>
+    <div class="card"><div id="chart"></div></div>
+    <div class="card tw">
+      <table>
+        <thead><tr><th>Month</th><th>Income</th><th>Expenses</th><th>Balance</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
