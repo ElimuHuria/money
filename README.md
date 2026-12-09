@@ -9,6 +9,7 @@ A simple personal money tracker. Add **income** and **expenses**, browse them by
 - Download the report as CSV (opens in Excel), download all entries as CSV
 - Print or save the report as PDF
 - Light and dark mode
+- Installable on your phone as an app (PWA), works offline
 - Data is saved in your browser (localStorage), no server needed
 
 ## Files
@@ -40,3 +41,7 @@ git push -u origin main
 ## Notes
 - Data lives only in the browser you use. Clearing browser data erases it, so download your CSV regularly as a backup.
 - Next step idea: add login and online storage with Supabase.
+
+## Install as an app (free)
+Open your GitHub Pages link in Chrome on Android, tap the **⋮ menu → Install app** (or **Add to Home screen**). It then opens full screen like a normal app, even offline.
+On iPhone: open the link in Safari → **Share → Add to Home Screen**.
